@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "msvc2022-x64-debug",
+      "inherits": "cmake-default-config",
+      "hidden": false,
+      "environment": {
+          "Qt6_DIR": "E:/Qt/6.10.1/msvc2022_64/lib/cmake/Qt6/",
+          "VCToolsInstallDir": "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/",
+          "QTC_BUILD_EXECUTABLE_CMDBRIDGE": "OFF"
+      },
+      "cacheVariables": {
+          "CMAKE_BUILD_TYPE": "Debug",
+          "CMAKE_C_COMPILER": "cl.exe",
+          "CMAKE_CXX_COMPILER": "cl.exe"
+      }
+    }
+  ]
+}

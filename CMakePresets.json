@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "cmake-default-config",
+      "displayName": "CMake Default Config",
+      "generator": "Ninja",
+      "hidden" : true,
+      "cacheVariables": {
+        "Your_var_name": "Your var value"
+      }
+    }
+  ]
+}
